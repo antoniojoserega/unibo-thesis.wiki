@@ -1,0 +1,7 @@
+* [[Home]]
+* [[Installazione e primo avvio]]
+* [[Configurazione]]
+* [[Struttura delle cartelle]]
+* [[Funzionalità avanzate]]
+* [[FAQ e risoluzione problemi]]
+* [[Contribuire al progetto]]
